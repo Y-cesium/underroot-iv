@@ -43,7 +43,7 @@ iframe{display:block;position:fixed;inset:0;visibility:hidden;background:#100f0c
 'use strict';
 (() => {
  const gate=document.getElementById('gate'),title=document.getElementById('status'),detail=document.getElementById('detail'),meter=document.getElementById('meter'),retry=document.getElementById('retry');
- const chunks=[["vault-d0e0db881d1b.bin",16802984],["vault-b01994bda029.bin",16802984]];
+ const chunks=[["vault-0ecf1b7fee3c.bin",16899170],["vault-2f1d9ed2c4b4.bin",16899170]];
  const set=(t,d)=>{title.textContent=t;detail.textContent=d};
  const fail=(t,d,again=false)=>{set(t,d);meter.hidden=true;retry.hidden=!again};
  retry.onclick=()=>location.reload();
